@@ -106,10 +106,8 @@ const avijat_chahar = {
 *Secure Web & Desktop Signature Management System for NZESSENTIALS*
 
 <div align="center">
-
 ![Project Demo](https://img.shields.io/badge/Status-Production_Ready-success?style=for-the-badge)
 ![Security](https://img.shields.io/badge/Security-Enterprise_Grade-red?style=for-the-badge)
-
 </div>
 
 **Key Features:**
