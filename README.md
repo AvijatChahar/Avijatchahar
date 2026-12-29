@@ -110,9 +110,10 @@ const avijat_chahar = {
 
 ### 🔐 *(Freelance Project)* Digital Signature Solution 
 *Secure Web & Desktop Signature Management System for NZESSENTIALS*
-<a href="https://nzessentials.co.nz/" target="_blank">Live</a>
-<div align="center">
-    
+
+[![Live Project](https://gh-stamps.vercel.app/api/Live?fontSize=14&borderRadius=6&borderWidth=0&padding=10&backgroundColor=ffffff&color=000000&borderColor=0b76b0&icon=bilibili&iconStyle=brands&shadowX=5&shadowY=3&shadowBlur=2&iconColor=08d958)](https://nzessentials.co.nz/)
+
+
 ![Project Demo](https://img.shields.io/badge/Status-Production_Ready-success?style=for-the-badge)
 ![Security](https://img.shields.io/badge/Security-Enterprise_Grade-red?style=for-the-badge)
 </div>
